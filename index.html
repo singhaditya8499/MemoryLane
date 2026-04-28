@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MemoryLane</title>
+    <meta
+      name="description"
+      content="MemoryLane is a Firebase-backed memory journal for saving trips, hikes, family moments, friend adventures, photos, dates, locations, and notes."
+    >
+    <link rel="stylesheet" href="styles/memorylane.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="MemoryLane home">
+        <span class="brand-mark" aria-hidden="true">ML</span>
+        <span>MemoryLane</span>
+      </a>
+      <nav class="top-nav" aria-label="MemoryLane navigation">
+        <a href="#memories">Memories</a>
+        <a href="add.html">Add Trip</a>
+        <a href="#stats">Stats</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-media" aria-hidden="true">
+          <img src="assets/memories/forest-overlook.png" alt="">
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Memory journal</p>
+          <h1 id="page-title">MemoryLane</h1>
+          <p>
+            A quiet place to collect the trips, hikes, family days, friend
+            adventures, chance meetings, and photos worth coming back to.
+          </p>
+        </div>
+      </section>
+
+      <section class="stats-strip" id="stats" aria-label="Memory stats">
+        <div>
+          <span id="stat-count">0</span>
+          <p>Memories saved</p>
+        </div>
+        <div>
+          <span id="stat-categories">0</span>
+          <p>Memory types</p>
+        </div>
+        <div>
+          <span id="stat-people">0</span>
+          <p>People included</p>
+        </div>
+      </section>
+
+      <section class="memory-section" id="memories" aria-labelledby="memories-title">
+        <div class="section-heading">
+          <p class="eyebrow">Your archive</p>
+          <h2 id="memories-title">Saved Memories</h2>
+        </div>
+        <div class="memory-grid" id="memory-grid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>MemoryLane keeps your archive in Firebase, ready for Vercel.</p>
+    </footer>
+
+    <script type="module" src="scripts/app.js"></script>
+  </body>
+</html>

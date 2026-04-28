@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Add Trip | MemoryLane</title>
+    <meta name="description" content="Add a new MemoryLane trip.">
+    <link rel="stylesheet" href="styles/memorylane.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="MemoryLane home">
+        <span class="brand-mark" aria-hidden="true">ML</span>
+        <span>MemoryLane</span>
+      </a>
+      <nav class="top-nav" aria-label="MemoryLane navigation">
+        <a href="index.html#memories">Memories</a>
+        <a href="add.html" aria-current="page">Add Trip</a>
+        <a href="index.html#stats">Stats</a>
+      </nav>
+    </header>
+
+    <main class="detail-shell">
+      <section class="form-layout" aria-labelledby="add-trip-title">
+        <div class="detail-copy">
+          <a class="back-link" href="index.html#memories">← All memories</a>
+          <p class="eyebrow">New memory</p>
+          <h1 id="add-trip-title">Add Trip</h1>
+          <p class="detail-summary">
+            Save the people, place, photos, and small details you want to find again later.
+          </p>
+        </div>
+
+        <form class="memory-form" id="add-trip-form">
+          <label>
+            <span>Title</span>
+            <input name="title" type="text" autocomplete="off" required>
+          </label>
+
+          <div class="form-row">
+            <label>
+              <span>Type</span>
+              <input name="category" type="text" value="Trip" autocomplete="off">
+            </label>
+            <label>
+              <span>Date</span>
+              <input name="date" type="date">
+            </label>
+          </div>
+
+          <label>
+            <span>Location</span>
+            <input name="location" type="text" autocomplete="off">
+          </label>
+
+          <label>
+            <span>People</span>
+            <input name="people" type="text" autocomplete="off" placeholder="Aditi, Rahul, Maya">
+          </label>
+
+          <label>
+            <span>Summary</span>
+            <textarea name="summary" rows="5" required></textarea>
+          </label>
+
+          <label>
+            <span>Photo URLs</span>
+            <textarea name="imageUrls" rows="4" placeholder="https://example.com/photo-1.jpg"></textarea>
+          </label>
+
+          <label>
+            <span>Details</span>
+            <textarea name="details" rows="4" placeholder="Favorite moment: Sunset by the lake"></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button class="card-link" type="submit">Save trip</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>MemoryLane keeps your archive in Firebase, ready for Vercel.</p>
+    </footer>
+
+    <script type="module" src="scripts/app.js"></script>
+  </body>
+</html>
